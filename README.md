@@ -3,27 +3,27 @@
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Kokila%20M&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20LLM%20%26%20RAG%20Systems%20%7C%20GenAI%20Builder&descAlignY=55&descSize=18)
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+Agentic+AI+%26+RAG+Systems;LangChain+%E2%80%A2+LangGraph+%E2%80%A2+Groq+%E2%80%A2+TensorFlow;Final-Year+AI%26DS+Engineer+%40+NIET;Writer+%40+LLMs+Unfiltered+Newsletter" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=F4A261&center=true&vCenter=true&width=650&lines=Building+Agentic+AI+%26+RAG+Systems;LangChain+%E2%80%A2+LangGraph+%E2%80%A2+Groq+%E2%80%A2+TensorFlow;Final-Year+AI%26DS+Engineer+%40+NIET;Writer+%40+LLMs+Unfiltered+Newsletter" alt="Typing SVG" />
 </a>
 
 <br/>
 
-![Academic](https://img.shields.io/badge/CGPA-8.79%2F10-6D28D9?style=flat-square&logo=googlescholar&logoColor=white)
-![Location](https://img.shields.io/badge/Location-Coimbatore,%20India-4C1D95?style=flat-square&logo=googlemaps&logoColor=white)
-![Graduation](https://img.shields.io/badge/Graduating-2027-7C3AED?style=flat-square&logo=graduation-cap&logoColor=white)
+![Academic](https://img.shields.io/badge/CGPA-8.79%2F10-E76F51?style=flat-square&logo=googlescholar&logoColor=white)
+![Location](https://img.shields.io/badge/Location-Coimbatore,%20India-2B1B12?style=flat-square&logo=googlemaps&logoColor=white)
+![Graduation](https://img.shields.io/badge/Graduating-2027-F4A261?style=flat-square&logo=graduation-cap&logoColor=white)
 
 <br/>
 
-<a href="https://kokilam-portfolio.web.app"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=firefox&logoColor=white"/></a>
-<a href="https://linkedin.com/in/kokilam"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:kokilam@example.com"><img src="https://img.shields.io/badge/Email-4C1D95?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/kokilamariyayi"><img src="https://img.shields.io/badge/GitHub-1E1B4B?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://kokilam-portfolio.web.app"><img src="https://img.shields.io/badge/Portfolio-F4A261?style=for-the-badge&logo=firefox&logoColor=white"/></a>
+<a href="https://linkedin.com/in/kokilam"><img src="https://img.shields.io/badge/LinkedIn-E76F51?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:kokilam@example.com"><img src="https://img.shields.io/badge/Email-2B1B12?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/kokilamariyayi"><img src="https://img.shields.io/badge/GitHub-1B1410?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=kokilamariyayi&color=6D28D9&style=flat-square&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/kokilamariyayi?color=6D28D9&style=flat-square&label=FOLLOWERS)
-![Stars](https://img.shields.io/github/stars/kokilamariyayi?color=6D28D9&style=flat-square&label=STARS)
+![Profile Views](https://komarev.com/ghpvc/?username=kokilamariyayi&color=E76F51&style=flat-square&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/kokilamariyayi?color=E76F51&style=flat-square&label=FOLLOWERS)
+![Stars](https://img.shields.io/github/stars/kokilamariyayi?color=E76F51&style=flat-square&label=STARS)
 
 </div>
 
@@ -42,21 +42,44 @@ Open To: AI/ML Engineer • GenAI/LLM Engineer • Applied AI roles @ product co
 ---
 
 ## Tech Stack
+*Only what I've actually shipped with, across real projects.*
 
 **Languages**
-![Python](https://skillicons.dev/icons?i=python) ![JS](https://skillicons.dev/icons?i=js) ![TS](https://skillicons.dev/icons?i=ts) ![Java](https://skillicons.dev/icons?i=java) ![C++](https://skillicons.dev/icons?i=cpp)
 
-**Frontend**
-![React](https://skillicons.dev/icons?i=react) ![TailwindCSS](https://skillicons.dev/icons?i=tailwind) ![HTML](https://skillicons.dev/icons?i=html) ![CSS](https://skillicons.dev/icons?i=css)
+![Python](https://img.shields.io/badge/Python-2B1B12?style=flat-square&logo=python&logoColor=F4A261)
+![TypeScript](https://img.shields.io/badge/TypeScript-2B1B12?style=flat-square&logo=typescript&logoColor=F4A261)
+![JavaScript](https://img.shields.io/badge/JavaScript-2B1B12?style=flat-square&logo=javascript&logoColor=F4A261)
+![SQL](https://img.shields.io/badge/SQL-2B1B12?style=flat-square&logo=postgresql&logoColor=F4A261)
 
-**Backend & Databases**
-![FastAPI](https://skillicons.dev/icons?i=fastapi) ![Flask](https://skillicons.dev/icons?i=flask) ![Firebase](https://skillicons.dev/icons?i=firebase) ![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![SQLite](https://skillicons.dev/icons?i=sqlite)
+**Frontend** — *portfolio site, SpendGenie UI, Parsify AI*
 
-**AI / ML / GenAI**
-![TensorFlow](https://skillicons.dev/icons?i=tensorflow) ![PyTorch](https://skillicons.dev/icons?i=pytorch) ![Scikit-learn](https://img.shields.io/badge/-scikit--learn-6D28D9?style=flat-square&logo=scikit-learn&logoColor=white) ![LangChain](https://img.shields.io/badge/-LangChain-4C1D95?style=flat-square&logo=chainlink&logoColor=white)
+![React](https://img.shields.io/badge/React-2B1B12?style=flat-square&logo=react&logoColor=F4A261)
+![TailwindCSS](https://img.shields.io/badge/Tailwind%20CSS-2B1B12?style=flat-square&logo=tailwindcss&logoColor=F4A261)
+![Framer Motion](https://img.shields.io/badge/Framer%20Motion-2B1B12?style=flat-square&logo=framer&logoColor=F4A261)
 
-**Cloud, DevOps & Tooling**
-![Azure](https://skillicons.dev/icons?i=azure) ![GCP](https://skillicons.dev/icons?i=gcp) ![Docker](https://skillicons.dev/icons?i=docker) ![Git](https://skillicons.dev/icons?i=git) ![GithubActions](https://skillicons.dev/icons?i=githubactions)
+**Backend & Data** — *VidyaPath, Text-to-SQL Agent, SpendGenie*
+
+![FastAPI](https://img.shields.io/badge/FastAPI-2B1B12?style=flat-square&logo=fastapi&logoColor=F4A261)
+![Flask](https://img.shields.io/badge/Flask-2B1B12?style=flat-square&logo=flask&logoColor=F4A261)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-2B1B12?style=flat-square&logo=databricks&logoColor=F4A261)
+![Firebase](https://img.shields.io/badge/Firebase-2B1B12?style=flat-square&logo=firebase&logoColor=F4A261)
+
+**AI / ML / GenAI** — *core focus across every project*
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-2B1B12?style=flat-square&logo=tensorflow&logoColor=F4A261)
+![Keras](https://img.shields.io/badge/Keras-2B1B12?style=flat-square&logo=keras&logoColor=F4A261)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-2B1B12?style=flat-square&logo=scikitlearn&logoColor=F4A261)
+![LangChain](https://img.shields.io/badge/LangChain-2B1B12?style=flat-square&logo=langchain&logoColor=F4A261)
+![LangGraph](https://img.shields.io/badge/LangGraph-2B1B12?style=flat-square&logo=graphql&logoColor=F4A261)
+![Groq](https://img.shields.io/badge/Groq%20API-2B1B12?style=flat-square&logo=lightning&logoColor=F4A261)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-2B1B12?style=flat-square&logo=yolo&logoColor=F4A261)
+
+**Cloud & Tooling** — *deployment for VidyaPath, Parsify AI, vehicle-damage-assess*
+
+![Azure](https://img.shields.io/badge/Azure-2B1B12?style=flat-square&logo=microsoftazure&logoColor=F4A261)
+![Firebase Hosting](https://img.shields.io/badge/Firebase%20Hosting-2B1B12?style=flat-square&logo=firebase&logoColor=F4A261)
+![Git](https://img.shields.io/badge/Git-2B1B12?style=flat-square&logo=git&logoColor=F4A261)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2B1B12?style=flat-square&logo=githubactions&logoColor=F4A261)
 
 ---
 
@@ -242,8 +265,8 @@ Focused on data analytics workflows and reporting for R&D use cases.
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-Solving%20Daily-6D28D9?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-4C1D95?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://geeksforgeeks.org/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Solving%20Daily-E76F51?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-2B1B12?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://geeksforgeeks.org/)
 
 </div>
 
@@ -253,10 +276,10 @@ Focused on data analytics workflows and reporting for R&D use cases.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=kokilamariyayi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D0221&title_color=A78BFA&icon_color=8B5CF6&text_color=C4B5FD" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kokilamariyayi&theme=tokyonight&hide_border=true&background=0D0221&stroke=A78BFA&ring=8B5CF6&fire=A78BFA&currStreakLabel=C4B5FD" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=kokilamariyayi&show_icons=true&theme=gruvbox&hide_border=true&bg_color=1B1410&title_color=F4A261&icon_color=F4A261&text_color=FFE8D6" width="48%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=kokilamariyayi&theme=gruvbox&hide_border=true&background=1B1410&stroke=F4A261&ring=F4A261&fire=F4A261&currStreakLabel=FFE8D6" width="48%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kokilamariyayi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D0221&title_color=A78BFA&text_color=C4B5FD" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kokilamariyayi&layout=compact&theme=gruvbox&hide_border=true&bg_color=1B1410&title_color=F4A261&text_color=FFE8D6" width="48%"/>
 
 </div>
 
@@ -266,7 +289,7 @@ Focused on data analytics workflows and reporting for R&D use cases.
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=kokilamariyayi&theme=algolia&no-frame=true&row=1&column=6&margin-w=8" />
+<img src="https://github-profile-trophy.vercel.app/?username=kokilamariyayi&theme=matrix&no-frame=true&row=1&column=6&margin-w=8" />
 
 </div>
 
@@ -276,7 +299,7 @@ Focused on data analytics workflows and reporting for R&D use cases.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kokilamariyayi&theme=react-dark&hide_border=true&bg_color=0D0221&color=A78BFA&line=8B5CF6&point=C4B5FD" width="95%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kokilamariyayi&theme=gruvbox&hide_border=true&bg_color=1B1410&color=F4A261&line=F4A261&point=FFE8D6" width="95%"/>
 
 </div>
 
@@ -321,10 +344,10 @@ Open To:
 
 <div align="center">
 
-<a href="mailto:kokilam@example.com"><img src="https://img.shields.io/badge/Gmail-6D28D9?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://linkedin.com/in/kokilam"><img src="https://img.shields.io/badge/LinkedIn-4C1D95?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/kokilamariyayi"><img src="https://img.shields.io/badge/GitHub-1E1B4B?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://kokilam-portfolio.web.app"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=firefox&logoColor=white"/></a>
+<a href="mailto:kokilam@example.com"><img src="https://img.shields.io/badge/Gmail-E76F51?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://linkedin.com/in/kokilam"><img src="https://img.shields.io/badge/LinkedIn-2B1B12?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/kokilamariyayi"><img src="https://img.shields.io/badge/GitHub-1B1410?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://kokilam-portfolio.web.app"><img src="https://img.shields.io/badge/Portfolio-F4A261?style=for-the-badge&logo=firefox&logoColor=white"/></a>
 
 </div>
 
