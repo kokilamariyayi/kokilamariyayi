@@ -15,6 +15,8 @@
 <br/>
 
 <a href="https://kokilam-portfolio.web.app"><img src="https://img.shields.io/badge/Portfolio-F4A261?style=for-the-badge&logo=firefox&logoColor=white"/></a>
+<a href="https://linkedin.com/in/kokila-m-ai-ds"><img src="https://img.shields.io/badge/LinkedIn-E76F51?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:kokilakoki3376@gmail.com"><img src="https://img.shields.io/badge/Gmail-2B1B12?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/kokilamariyayi"><img src="https://img.shields.io/badge/GitHub-1B1410?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <br/><br/>
@@ -89,7 +91,7 @@ Self-correcting natural-language-to-SQL agent that iteratively refines failed qu
 
 | Stack | Scale | Performance | Security | Impact | Repository |
 |---|---|---|---|---|---|
-| LangGraph, LangChain, Groq, ChromaDB, FastAPI | Multi-turn query correction loop | 75% → 91.7% accuracy with self-correction | Parameterized query execution | Production-shaped agentic SQL pipeline | [View Repo](https://github.com/kokilamariyayi) |
+| LangGraph, LangChain, Groq, ChromaDB, FastAPI | Multi-turn query correction loop | 75% → 91.7% accuracy with self-correction | Parameterized query execution | Production-shaped agentic SQL pipeline | [text-to-query](https://github.com/kokilamariyayi/text-to-query) |
 
 </details>
 
@@ -100,7 +102,7 @@ A structured adversarial evaluation suite for LLM robustness testing across mult
 
 | Stack | Scale | Performance | Security | Impact | Repository |
 |---|---|---|---|---|---|
-| Python, Groq, custom eval harness | 520+ adversarial prompts, 6 failure categories | 17.6% violation-rate reduction via MART loop | Full git-history secret remediation | Reusable red-teaming framework for LLM apps | [llm-eval-redteam](https://github.com/kokilamariyayi) |
+| Python, Groq, custom eval harness | 520+ adversarial prompts, 6 failure categories | 17.6% violation-rate reduction via MART loop | Full git-history secret remediation | Reusable red-teaming framework for LLM apps | [llm-eval-redteam](https://github.com/kokilamariyayi/llm-eval-redteam) |
 
 </details>
 
@@ -122,7 +124,7 @@ Agentic pipeline benchmarked across diverse queries with iterative self-correcti
 
 | Stack | Scale | Performance | Security | Impact | Repository |
 |---|---|---|---|---|---|
-| LangGraph, Groq | Benchmarked on 30+ queries | 76.7% success rate | Sandboxed execution | Demonstrates agentic reliability patterns | [self-correcting-llm-agent](https://github.com/kokilamariyayi) |
+| LangGraph, Groq | Benchmarked on 30+ queries | 76.7% success rate | Sandboxed execution | Demonstrates agentic reliability patterns | [self-correcting-llm-agent](https://github.com/kokilamariyayi/self-correcting-llm-agent) |
 
 </details>
 
@@ -133,7 +135,7 @@ Personal finance forecasting tool with real regression benchmarking, not a black
 
 | Stack | Scale | Performance | Security | Impact | Repository |
 |---|---|---|---|---|---|
-| Flask, React, scikit-learn | Ridge, Lasso, Random Forest benchmarked | 48.3% MAE improvement over baseline | Local data handling | Genuine model comparison, not a toy forecast | [SpendGenie](https://github.com/kokilamariyayi) |
+| Flask, React, scikit-learn | Ridge, Lasso, Random Forest benchmarked | 48.3% MAE improvement over baseline | Local data handling | Genuine model comparison, not a toy forecast | [expense-forecasting-ai-tool](https://github.com/kokilamariyayi/expense-forecasting-ai-tool) |
 
 </details>
 
@@ -144,7 +146,7 @@ End-to-end vehicle damage detection and cost estimation pipeline, deployed to Az
 
 | Stack | Scale | Performance | Security | Impact | Repository |
 |---|---|---|---|---|---|
-| YOLOv8, EfficientNet-B4, Azure | Damage detection + PDF report generation | Automated cost estimation pipeline | Cloud-hosted inference | Deployed insurance-style assessment tool | [vehicle-damage-assess](https://github.com/kokilamariyayi) |
+| YOLOv8, EfficientNet-B4, Azure | Damage detection + PDF report generation | Automated cost estimation pipeline | Cloud-hosted inference | Deployed insurance-style assessment tool | [vehicle-damage-assess](https://github.com/kokilamariyayi/vehicle-damage-assess) |
 
 </details>
 
@@ -155,7 +157,7 @@ Document classification and field-extraction app with voice transcription suppor
 
 | Stack | Scale | Performance | Security | Impact | Repository |
 |---|---|---|---|---|---|
-| Groq, FastAPI, React, Firebase | Multi-document-type classification | Groq Whisper transcription integrated | Firebase-hosted auth | Live deployed document intelligence tool | [Parsify AI](https://parsify-ai.web.app) |
+| Groq, FastAPI, React, Firebase | Multi-document-type classification | Groq Whisper transcription integrated | Firebase-hosted auth | Live deployed document intelligence tool | [parsify-ai](https://github.com/kokilamariyayi/parsify-ai) |
 
 </details>
 
@@ -328,6 +330,8 @@ Open To:
 
 <div align="center">
 
+<a href="mailto:kokilakoki3376@gmail.com"><img src="https://img.shields.io/badge/Gmail-E76F51?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://linkedin.com/in/kokila-m-ai-ds"><img src="https://img.shields.io/badge/LinkedIn-2B1B12?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://github.com/kokilamariyayi"><img src="https://img.shields.io/badge/GitHub-1B1410?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://kokilam-portfolio.web.app"><img src="https://img.shields.io/badge/Portfolio-F4A261?style=for-the-badge&logo=firefox&logoColor=white"/></a>
 
