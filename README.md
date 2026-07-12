@@ -15,8 +15,6 @@
 <br/>
 
 <a href="https://kokilam-portfolio.web.app"><img src="https://img.shields.io/badge/Portfolio-F4A261?style=for-the-badge&logo=firefox&logoColor=white"/></a>
-<a href="https://linkedin.com/in/kokilam"><img src="https://img.shields.io/badge/LinkedIn-E76F51?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:kokilam@example.com"><img src="https://img.shields.io/badge/Email-2B1B12?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/kokilamariyayi"><img src="https://img.shields.io/badge/GitHub-1B1410?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <br/><br/>
@@ -47,22 +45,8 @@ Open To: AI/ML Engineer • GenAI/LLM Engineer • Applied AI roles @ product co
 **Languages**
 
 ![Python](https://img.shields.io/badge/Python-2B1B12?style=flat-square&logo=python&logoColor=F4A261)
-![TypeScript](https://img.shields.io/badge/TypeScript-2B1B12?style=flat-square&logo=typescript&logoColor=F4A261)
-![JavaScript](https://img.shields.io/badge/JavaScript-2B1B12?style=flat-square&logo=javascript&logoColor=F4A261)
+![Java](https://img.shields.io/badge/Java-2B1B12?style=flat-square&logo=openjdk&logoColor=F4A261)
 ![SQL](https://img.shields.io/badge/SQL-2B1B12?style=flat-square&logo=postgresql&logoColor=F4A261)
-
-**Frontend** — *portfolio site, SpendGenie UI, Parsify AI*
-
-![React](https://img.shields.io/badge/React-2B1B12?style=flat-square&logo=react&logoColor=F4A261)
-![TailwindCSS](https://img.shields.io/badge/Tailwind%20CSS-2B1B12?style=flat-square&logo=tailwindcss&logoColor=F4A261)
-![Framer Motion](https://img.shields.io/badge/Framer%20Motion-2B1B12?style=flat-square&logo=framer&logoColor=F4A261)
-
-**Backend & Data** — *VidyaPath, Text-to-SQL Agent, SpendGenie*
-
-![FastAPI](https://img.shields.io/badge/FastAPI-2B1B12?style=flat-square&logo=fastapi&logoColor=F4A261)
-![Flask](https://img.shields.io/badge/Flask-2B1B12?style=flat-square&logo=flask&logoColor=F4A261)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-2B1B12?style=flat-square&logo=databricks&logoColor=F4A261)
-![Firebase](https://img.shields.io/badge/Firebase-2B1B12?style=flat-square&logo=firebase&logoColor=F4A261)
 
 **AI / ML / GenAI** — *core focus across every project*
 
@@ -344,8 +328,6 @@ Open To:
 
 <div align="center">
 
-<a href="mailto:kokilam@example.com"><img src="https://img.shields.io/badge/Gmail-E76F51?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://linkedin.com/in/kokilam"><img src="https://img.shields.io/badge/LinkedIn-2B1B12?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://github.com/kokilamariyayi"><img src="https://img.shields.io/badge/GitHub-1B1410?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://kokilam-portfolio.web.app"><img src="https://img.shields.io/badge/Portfolio-F4A261?style=for-the-badge&logo=firefox&logoColor=white"/></a>
 
