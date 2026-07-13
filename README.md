@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Kokila%20M&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20LLM%20%26%20RAG%20Systems%20%7C%20GenAI%20Builder&descAlignY=55&descSize=18)
+# Kokila M
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=F4A261&center=true&vCenter=true&width=650&lines=Building+Agentic+AI+%26+RAG+Systems;LangChain+%E2%80%A2+LangGraph+%E2%80%A2+Groq+%E2%80%A2+TensorFlow;Final-Year+AI%26DS+Engineer+%40+NIET;Writer+%40+LLMs+Unfiltered+Newsletter" alt="Typing SVG" />
@@ -258,44 +258,11 @@ Focused on data analytics workflows and reporting for R&D use cases.
 
 ---
 
-## GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=kokilamariyayi&show_icons=true&theme=gruvbox&hide_border=true&bg_color=1B1410&title_color=F4A261&icon_color=F4A261&text_color=FFE8D6" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kokilamariyayi&theme=gruvbox&hide_border=true&background=1B1410&stroke=F4A261&ring=F4A261&fire=F4A261&currStreakLabel=FFE8D6" width="48%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kokilamariyayi&layout=compact&theme=gruvbox&hide_border=true&bg_color=1B1410&title_color=F4A261&text_color=FFE8D6" width="48%"/>
-
-</div>
-
----
-
-## GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=kokilamariyayi&theme=matrix&no-frame=true&row=1&column=6&margin-w=8" />
-
-</div>
-
----
-
 ## Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kokilamariyayi&theme=gruvbox&hide_border=true&bg_color=1B1410&color=F4A261&line=F4A261&point=FFE8D6" width="95%"/>
-
-</div>
-
----
-
-## Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/kokilamariyayi/kokilamariyayi/output/github-contribution-grid-snake.svg" width="95%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kokilamariyayi&theme=gruvbox&hide_border=true&bg_color=1B1410&color=F4A261&line=F4A261&point=FFE8D6&cache_seconds=86400" width="95%"/>
 
 </div>
 
