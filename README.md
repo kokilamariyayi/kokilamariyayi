@@ -1,6 +1,6 @@
 <div align="center">
 
-# Kokila M
+# KOKILA M
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=F4A261&center=true&vCenter=true&width=650&lines=Building+Agentic+AI+%26+RAG+Systems;LangChain+%E2%80%A2+LangGraph+%E2%80%A2+Groq+%E2%80%A2+TensorFlow;Final-Year+AI%26DS+Engineer+%40+NIET;Writer+%40+LLMs+Unfiltered+Newsletter" alt="Typing SVG" />
